@@ -1,4 +1,4 @@
-### try_hack_me_write_ups
+# try_hack_me_write_ups
 # 🚩 TryHackMe Solutions & Walkthroughs
 
 Welcome! 👋 
